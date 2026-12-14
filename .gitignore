@@ -1,0 +1,15 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+.idea/
+*.xcworkspace/
+*.xcodeproj/
+*.sln
+*.VC.db
+.DS_Store
+Builds/
+/Eclipse.zip
+/Build/Mac/FileOpenOrder/
